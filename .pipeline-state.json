@@ -1,0 +1,45 @@
+{
+  "projectDir": "/Users/dongsub/Documents/Potential/projects/hire-agent/agent-house-bot/generated/crown-cuts-app-0fd26676",
+  "orderId": "a4196593-484c-4678-8805-4c9d40d6119e",
+  "input": {
+    "app_name": "crown-cuts-app",
+    "features": [
+      "booking",
+      "walk-in-queue",
+      "client-crm",
+      "sms-reminders",
+      "loyalty",
+      "analytics-full",
+      "payments",
+      "commission-tracking"
+    ],
+    "business_info": {
+      "name": "Crown Cuts",
+      "address": "Atlanta, GA",
+      "barber_count": 8,
+      "booking_system": "Square Appointments"
+    },
+    "message": "Building your Crown Cuts PRD now — this maps out every feature before we write a line of code.",
+    "stop_after": "prd"
+  },
+  "completedPhases": [
+    "init",
+    "prd",
+    "design",
+    "database",
+    "backend",
+    "frontend",
+    "integrate"
+  ],
+  "phaseResults": [
+    "Setting up your project: Scaffolded 12 files",
+    "Generating your requirements document: Generated PRD: crown-cuts-app_PRD_260310.md (11490 chars). Sent to client for review.",
+    "Designing your pages: Generated 2 HTML designs: User App, Admin Dashboard",
+    "Setting up your data storage: Generated 18 database files (entities + migration)",
+    "Building the backend: Generated 10 backend files (controllers, services, DTOs)",
+    "Building the user interface: Generated 8 frontend files (pages, components, hooks)",
+    "Wiring frontend to backend APIs: Integration included in frontend build"
+  ],
+  "createdAt": "2026-03-10T03:00:02.296Z",
+  "updatedAt": "2026-03-10T03:05:54.652Z"
+}

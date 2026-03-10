@@ -1,0 +1,23 @@
+{
+  "projectId": "e5a4add2",
+  "appName": "crown-cuts-app",
+  "businessName": "Crown Cuts",
+  "features": [
+    "booking",
+    "walk-in-queue",
+    "client-crm",
+    "sms-reminders",
+    "loyalty",
+    "analytics-full",
+    "payments",
+    "commission-tracking"
+  ],
+  "businessInfo": {
+    "name": "Crown Cuts",
+    "address": "Atlanta, GA",
+    "barber_count": 8,
+    "booking_system": "Square Appointments"
+  },
+  "generatedDir": "/Users/dongsub/Documents/Potential/projects/hire-agent/agent-house-bot/generated/crown-cuts-app-0fd26676",
+  "createdAt": "2026-03-10T03:00:31.435Z"
+}

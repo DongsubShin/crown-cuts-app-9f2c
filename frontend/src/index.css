@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #ED1C24;
+}
+
+@theme {
+  --color-primary: var(--primary);
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
